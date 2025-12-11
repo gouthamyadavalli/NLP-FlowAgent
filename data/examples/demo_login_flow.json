@@ -1,0 +1,45 @@
+{
+  "id": "demo_login_flow",
+  "flow_description": "User navigates to login page, enters credentials, and logs in",
+  "actions": [
+    {
+      "type": "navigate",
+      "value": "https://demo.example.com/login"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "email-input",
+        "css": "#email"
+      },
+      "value": "user@example.com"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "password-input",
+        "css": "#password"
+      },
+      "value": "SecurePass123"
+    },
+    {
+      "type": "click",
+      "locator": {
+        "data-testid": "login-button",
+        "css": "button[type='submit']",
+        "text": "Log In"
+      }
+    },
+    {
+      "type": "assert",
+      "locator": {
+        "data-testid": "dashboard",
+        "text": "Welcome"
+      }
+    }
+  ],
+  "metadata": {
+    "domain": "authentication",
+    "created": "2025-11-16"
+  }
+}

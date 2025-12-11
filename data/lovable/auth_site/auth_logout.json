@@ -1,0 +1,61 @@
+{
+  "id": "auth_logout",
+  "flow_description": "User logs in then logs out",
+  "actions": [
+    {
+      "type": "navigate",
+      "value": "http://localhost:8000/login.html"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "email-input"
+      },
+      "value": "test@example.com"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "password-input"
+      },
+      "value": "password123"
+    },
+    {
+      "type": "click",
+      "locator": {
+        "data-testid": "login-button"
+      }
+    },
+    {
+      "type": "wait",
+      "value": "1000"
+    },
+    {
+      "type": "assert",
+      "locator": {
+        "data-testid": "dashboard"
+      }
+    },
+    {
+      "type": "click",
+      "locator": {
+        "data-testid": "logout-button"
+      }
+    },
+    {
+      "type": "wait",
+      "value": "500"
+    },
+    {
+      "type": "assert",
+      "locator": {
+        "data-testid": "login-button",
+        "text": "Sign In"
+      }
+    }
+  ],
+  "metadata": {
+    "domain": "authentication",
+    "expected_outcome": "User is logged out and redirected to login page"
+  }
+}

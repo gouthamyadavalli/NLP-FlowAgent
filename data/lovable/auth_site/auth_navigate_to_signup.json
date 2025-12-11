@@ -1,0 +1,32 @@
+{
+  "id": "auth_navigate_to_signup",
+  "flow_description": "User navigates from login to signup page",
+  "actions": [
+    {
+      "type": "navigate",
+      "value": "http://localhost:8000/login.html"
+    },
+    {
+      "type": "click",
+      "locator": {
+        "data-testid": "signup-link",
+        "text": "Sign up"
+      }
+    },
+    {
+      "type": "wait",
+      "value": "500"
+    },
+    {
+      "type": "assert",
+      "locator": {
+        "data-testid": "signup-button",
+        "text": "Create Account"
+      }
+    }
+  ],
+  "metadata": {
+    "domain": "navigation",
+    "expected_outcome": "Signup page is displayed"
+  }
+}

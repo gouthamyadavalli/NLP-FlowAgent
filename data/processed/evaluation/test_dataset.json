@@ -1,0 +1,239 @@
+[
+  {
+    "website": "tesla",
+    "domain": "Shopping",
+    "subdomain": "Auto",
+    "user_summary": "The user wants to build an agent that can search and filter Tesla vehicle inventory by model, condition, color, features, and location on the Tesla website.",
+    "flows": [
+      "Find new Tesla Model Y vehicles with a white exterior, black interior, and long range battery, located within 100 miles of zip code 90210.",
+      "Show me all available used Tesla Model 3 Performance cars, any color, located in the state of Florida.",
+      "Search for new Cybertrucks with the 'Foundation Series' package, no specific color preference, available nationwide.",
+      "List all red Tesla Model X vehicles, new or used, that have the 6-seat interior configuration, in California."
+    ]
+  },
+  {
+    "website": "jetblue",
+    "domain": "Travel",
+    "subdomain": "Airlines",
+    "user_summary": "The user wants to build an agent that can search for and book flight + cruise vacation packages on JetBlue for a specified number of travelers, dates, origin, and departure port, with an emphasis on finding the cheapest options for flights, hotels, and cruise rooms.",
+    "flows": [
+      "Find the absolute cheapest JetBlue flight and cruise package for 2 adults, flying from Boston (BOS) on November 10th, 2024, with the cruise departing from Fort Lauderdale (FLL). Please show me the best option you find.",
+      "I need to book a JetBlue flight and cruise vacation for a family of 4 (2 adults, 2 children). We want to fly from New York (JFK) between December 20th and December 27th, and the cruise should depart from Miami (MIA). Focus on finding the lowest price for the entire package, including flights, hotel, and cruise room.",
+      "Search for the most budget-friendly JetBlue flight + cruise options for a solo traveler. I'm flexible to depart from either Washington DC (DCA) or Baltimore (BWI) around mid-February 2025, with the cruise leaving from Port Canaveral. Present the top 3 cheapest overall packages."
+    ]
+  },
+  {
+    "website": "kayak",
+    "domain": "Travel",
+    "subdomain": "Airlines",
+    "user_summary": "The user wants to build an agent that can search for car rentals on Kayak, specify vehicle type, location, and duration, and identify the cheapest available option.",
+    "flows": [
+      "Find the cheapest SUV rental on Kayak for pickup at Denver International Airport (DIA) on October 26th at 3 PM, returning October 30th at 11 AM.",
+      "I need to rent an economy car in Orlando for a week, starting next Tuesday. Can you find the lowest price on Kayak?",
+      "Hey agent, I'm planning a trip to San Francisco in mid-November and need a mid-size car. Please check Kayak for the best deal on rentals for about 5 days.",
+      "Locate the cheapest luxury car rental on Kayak picking up from JFK Airport on August 1st at 9 AM and dropping off at Newark Liberty International Airport (EWR) on August 5th at 6 PM."
+    ]
+  },
+  {
+    "website": "newegg",
+    "domain": "Shopping",
+    "subdomain": "Digital",
+    "user_summary": "The user wants to build an agent that can search for and add compatible computer components to the shopping cart on newegg, applying price constraints to specific items.",
+    "flows": [
+      "I'm building a new gaming PC. Find an AMD Ryzen 7 7800X3D CPU, a compatible AM5 motherboard, 32GB DDR5 RAM, and an NVIDIA RTX 4070 Super graphics card. Add all compatible items to my Newegg cart, ensuring the graphics card does not exceed $600.",
+      "I want to upgrade my current system. I have an Intel Core i7-13700K processor. Find a compatible Z790 motherboard and 64GB (2x32GB) DDR5 RAM on Newegg. Add both to my cart, making sure the motherboard is under $250 and the RAM kit is under $180.",
+      "I need an NVIDIA RTX 3060 graphics card from Newegg, and it *must* be priced under $280. Once you find a suitable option, add it to my cart, then locate a compatible Intel i5-12400F CPU and a suitable 650W power supply unit (PSU) under $90.",
+      "Help me put together a basic budget office PC. I need an Intel i3-12100 CPU, a compatible Micro-ATX motherboard, 16GB DDR4 RAM, and a 1TB NVMe SSD. The CPU should not cost more than $110. Add all compatible items to the Newegg cart, aiming for the most cost-effective options for the remaining parts."
+    ]
+  },
+  {
+    "website": "budget",
+    "domain": "Travel",
+    "subdomain": "Car rental",
+    "user_summary": "The user wants to build an agent that can search for and book car rentals on Budget, specifying vehicle type, flexible pickup and exact drop-off locations, dates, times, additional services, and completing the payment process.",
+    "flows": [
+      "I need to book an intermediate SUV from Budget, picking it up flexibly around Miami International Airport on August 15th at 11 AM and dropping it off at Fort Lauderdale Airport on August 20th at 4 PM. Please include GPS and roadside assistance, then complete the payment.",
+      "Find me a compact car to rent via Budget. I want to pick it up near downtown San Francisco on July 1st at 9 AM and return it to SFO on July 4th at 2 PM. Add an additional driver and ensure full insurance coverage, then book it.",
+      "Rent a luxury sedan through Budget, picking it up at Las Vegas McCarran Airport on September 5th at 3 PM and returning it to the same location on September 8th at 6 PM. I don't need any extra services; just find the best rate and process the payment.",
+      "I need a standard full-size car from Budget for a week, starting next Monday. I'll pick it up at the New York Penn Station area and drop it off at Newark Airport. Use my usual preferences for add-ons and finalize the booking."
+    ]
+  },
+  {
+    "website": "bookdepository",
+    "domain": "Shopping",
+    "subdomain": "Speciality",
+    "user_summary": "The user wants to build an agent that can search for and filter best-selling books on Book Depository based on language, price, format (digital), and stock availability.",
+    "flows": [
+      "Find me the best-selling digital books in English on Book Depository, under \u00a320, that are currently in stock.",
+      "I'm looking for best-selling digital books in Spanish on Book Depository. Show me only those available and priced under \u20ac15.",
+      "Can you list the best-selling digital books in French that are in stock on Book Depository and cost less than $25?",
+      "Search Book Depository for best-selling digital books available in German, in stock, and under $30."
+    ]
+  },
+  {
+    "website": "airbnb",
+    "domain": "Travel",
+    "subdomain": "Hotel",
+    "user_summary": "The user wants to build an agent that can search for and filter accommodations on Airbnb based on property type, location, dates, and price range.",
+    "flows": [
+      "Find an entire home on Airbnb in Rome for the first week of August, priced between $150 and $250 per night.",
+      "I'm looking for a private room on Airbnb in Barcelona for a long weekend in September, with a budget of under $100 a night.",
+      "Search Airbnb for apartments in Kyoto available next month, keeping the price under $120 per night.",
+      "Locate a villa on Airbnb in Tuscany for a week in June, with a maximum price of $500 per night."
+    ]
+  },
+  {
+    "website": "ticketcenter",
+    "domain": "Entertainment",
+    "subdomain": "Event",
+    "user_summary": "The user wants to build an agent that can search for event tickets on ticketcenter by event/team and date, then identify the most expensive available ticket.",
+    "flows": [
+      "Find the most expensive ticket for the Red Hot Chili Peppers concert on August 20th, 2024, on ticketcenter.",
+      "Search ticketcenter for the highest-priced ticket available for any Boston Celtics game in November 2024.",
+      "What's the most expensive ticket on ticketcenter for a comedy show happening this upcoming weekend?",
+      "Locate the priciest ticket for the World Series final on October 30th, 2024, via ticketcenter."
+    ]
+  },
+  {
+    "website": "parking",
+    "domain": "Travel",
+    "subdomain": "Other",
+    "user_summary": "The user wants to build an agent that can search for specific vehicle parking types on parking.com near a given landmark or address.",
+    "flows": [
+      "Find an EV charging parking spot on parking.com near 10 Downing Street, London.",
+      "I need to find handicapped parking options on parking.com near the Madison Square Garden for next Tuesday evening.",
+      "Look for parking that can accommodate an RV on parking.com near the Grand Canyon South Rim visitor center.",
+      "Search parking.com for covered long-term parking near the Empire State Building for 3 days next month."
+    ]
+  },
+  {
+    "website": "resy",
+    "domain": "Travel",
+    "subdomain": "Restaurant",
+    "user_summary": "The user wants to build an agent that can find, save, and book restaurant reservations on Resy for a specified location, date, time, and party size, based on criteria like top-rated.",
+    "flows": [
+      "Please book a top-rated restaurant on Resy in Manhattan for two people on December 31st at 8 PM.",
+      "Find me some highly-rated Italian restaurants on Resy in downtown Chicago for a group of 6 next Saturday around 7 PM, and save the top three options for me to review.",
+      "I need to book a romantic restaurant with outdoor seating on Resy in West Village, NYC for two on February 14th at 7:30 PM. Please book the best available one immediately.",
+      "Search Resy for casual dinner spots in Austin for 4 people, any evening next week between 6 PM and 8 PM. Just save a few good options for me to review tomorrow."
+    ]
+  },
+  {
+    "website": "soundcloud",
+    "domain": "Entertainment",
+    "subdomain": "Music",
+    "user_summary": "The user wants to build an agent that can manage user account settings on SoundCloud, specifically clearing playback history.",
+    "flows": [
+      "Clear my playback history on SoundCloud.",
+      "I want to refresh my SoundCloud recommendations. Can you clear my listening history for me?",
+      "Go to my SoundCloud account settings and clear all past playback data.",
+      "My SoundCloud feed feels stale. Please clear my listening history to help me discover new tracks."
+    ]
+  },
+  {
+    "website": "booking",
+    "domain": "Travel",
+    "subdomain": "General",
+    "user_summary": "The user wants to build an agent that can search for, filter, check availability for, and book tours and attractions on booking, based on location, date, popularity, cancellation options, and passenger count.",
+    "flows": [
+      "I need to book a popular historical tour in Rome for July 15th for two adults. Please ensure it offers free cancellation, check its availability, and then proceed with the booking.",
+      "Find highly-rated adventure activities in Queenstown, New Zealand, for a group of three during the last week of August. Prioritize options with free cancellation and confirm availability before booking the most popular one.",
+      "I'm planning a trip to Paris on October 1st with my spouse and want to find a unique culinary experience. Search for options, filter by popularity and flexible cancellation, check availability, and book the top-rated one."
+    ]
+  },
+  {
+    "website": "redbox",
+    "domain": "Entertainment",
+    "subdomain": "Movie",
+    "user_summary": "The user wants to build an agent that can navigate the Redbox website to find and extract technical information, such as software requirements for specific devices supporting its streaming services.",
+    "flows": [
+      "What are the software requirements for streaming Redbox content on a PlayStation 5?",
+      "List the compatible operating system versions for Redbox streaming on the latest Apple TV 4K.",
+      "Find the recommended internet speed for 4K streaming with Redbox on smart TVs.",
+      "What are the supported browser versions for Redbox's web streaming service?"
+    ]
+  },
+  {
+    "website": "tesla",
+    "domain": "Shopping",
+    "subdomain": "Auto",
+    "user_summary": "The user wants to build an agent that can add a specific product with user-provided details to the cart on the Tesla Shop website.",
+    "flows": [
+      "Add a Midnight Silver Metallic Tesla Model 3 Long Range with 19-inch Sport Wheels to my cart on the Tesla Shop.",
+      "I need to add two Gen 3 Wall Connectors (24ft cable) to my Tesla Shop cart.",
+      "Put a Tesla Cyberwhistle into my cart on the official Tesla Shop website.",
+      "Please add the 'Model Y All-Weather Interior Liners' to my Tesla Shop cart."
+    ]
+  },
+  {
+    "website": "parking",
+    "domain": "Travel",
+    "subdomain": "Other",
+    "user_summary": "The user wants to build an agent that can browse events on parking.com associated with a specific venue.",
+    "flows": [
+      "What events are happening at Madison Square Garden?",
+      "Find upcoming events for the Hollywood Bowl.",
+      "Are there any concerts at the Beacon Theatre next month?",
+      "List all events scheduled for the United Center."
+    ]
+  },
+  {
+    "website": "redbox",
+    "domain": "Entertainment",
+    "subdomain": "Movie",
+    "user_summary": "The user wants to build an agent that can search for and filter movies available for rent at Redbox kiosks based on location and new releases.",
+    "flows": [
+      "Find new release movies available for rent at Redbox kiosks within a 5-mile radius of my current location.",
+      "Is 'Dune: Part Two' available at any Redbox kiosk near the zip code 90210?",
+      "Show me all the new horror movie rentals at the Redbox kiosk inside the Kroger on Main Street.",
+      "What are the latest action movies I can rent from Redbox kiosks around downtown Austin?"
+    ]
+  },
+  {
+    "website": "agoda",
+    "domain": "Travel",
+    "subdomain": "General",
+    "user_summary": "The user wants to build an agent that can search for and filter accommodation (e.g., motels) on Agoda by location, dates, and number of guests, to identify the cheapest available options.",
+    "flows": [
+      "Find the cheapest motels on Agoda in Miami from August 10th to August 15th for 2 adults.",
+      "I need to find the lowest-priced accommodation on Agoda in Tokyo for a family of 4, staying for 7 nights around November 2024. Prioritize motel options.",
+      "Search Agoda for budget-friendly motels in Berlin for a solo traveler during the last week of September. List the top 3 cheapest options.",
+      "Locate the most affordable motels on Agoda for a group of 5 attending a conference in Orlando from July 22nd to July 26th."
+    ]
+  },
+  {
+    "website": "mbta",
+    "domain": "Travel",
+    "subdomain": "Ground",
+    "user_summary": "The user wants to build an agent that can calculate and compare fare options for public transportation routes on MBTA between specified stations.",
+    "flows": [
+      "Compare the fare options for an MBTA trip from Kendall/MIT to Government Center.",
+      "Find the lowest cost MBTA fare from Ashmont to Davis Square and detail what kind of ticket or card that fare applies to.",
+      "List all possible MBTA routes and their corresponding fare types/costs for traveling between Back Bay and Porter Square.",
+      "What would be the cost of a single-ride ticket versus using a CharlieCard for an MBTA journey from Maverick to Copley Square?"
+    ]
+  },
+  {
+    "website": "united",
+    "domain": "Travel",
+    "subdomain": "Airlines",
+    "user_summary": "The user wants to build an agent that can search for flight schedules on United between specified origin and destination airports for a given date, and retrieve upgrade details for a particular flight.",
+    "flows": [
+      "Find United flights from Chicago O'Hare (ORD) to San Francisco (SFO) on October 26th.",
+      "Show me the United flight schedules from Boston (BOS) to Los Angeles (LAX) for November 15, 2023.",
+      "What are the upgrade options and costs for United flight UA2345 from Denver to Seattle on December 1st?",
+      "Search for United flights from New York (all airports) to London Heathrow (LHR) on December 20th, and for any non-stop results, retrieve the upgrade details."
+    ]
+  },
+  {
+    "website": "uniqlo",
+    "domain": "Shopping",
+    "subdomain": "Fashion",
+    "user_summary": "The user wants to build an agent that can search for products on Uniqlo, apply filters like category, gender, color, and size, add multiple items to the cart, and view the cart contents.",
+    "flows": [
+      "Find a 'women's lightweight down jacket' on Uniqlo, filter for size 'M' and color 'black', then add it to my cart.",
+      "I need to buy a few things from Uniqlo. First, search for 'men's graphic tees', apply filters for size 'L' and color 'white', and add the first result. Then, find 'women's heattech leggings', filter for size 'S' and color 'grey', and add those. Finally, show me the contents of my shopping cart.",
+      "On Uniqlo, please get me a 'red' 'men's flannel shirt' in size 'XL' and a 'blue' 'women's ribbed cardigan' in size 'M'. After adding both, please show me everything in the cart."
+    ]
+  }
+]

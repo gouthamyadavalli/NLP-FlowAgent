@@ -1,0 +1,52 @@
+{
+  "id": "auth_login_success",
+  "flow_description": "User successfully logs in with valid credentials",
+  "actions": [
+    {
+      "type": "navigate",
+      "value": "http://localhost:8000/login.html"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "email-input",
+        "css": "#email"
+      },
+      "value": "test@example.com"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "password-input",
+        "css": "#password"
+      },
+      "value": "password123"
+    },
+    {
+      "type": "click",
+      "locator": {
+        "data-testid": "login-button",
+        "css": "button[type='submit']"
+      }
+    },
+    {
+      "type": "wait",
+      "value": "1000"
+    },
+    {
+      "type": "assert",
+      "locator": {
+        "data-testid": "dashboard",
+        "text": "Welcome"
+      }
+    }
+  ],
+  "metadata": {
+    "domain": "authentication",
+    "expected_outcome": "User sees dashboard with welcome message",
+    "test_credentials": {
+      "email": "test@example.com",
+      "password": "password123"
+    }
+  }
+}

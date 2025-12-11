@@ -1,0 +1,45 @@
+{
+  "id": "auth_login_failure",
+  "flow_description": "User attempts login with invalid credentials and sees error",
+  "actions": [
+    {
+      "type": "navigate",
+      "value": "http://localhost:8000/login.html"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "email-input"
+      },
+      "value": "wrong@example.com"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "password-input"
+      },
+      "value": "wrongpassword"
+    },
+    {
+      "type": "click",
+      "locator": {
+        "data-testid": "login-button"
+      }
+    },
+    {
+      "type": "wait",
+      "value": "500"
+    },
+    {
+      "type": "assert",
+      "locator": {
+        "data-testid": "error-message",
+        "text": "Invalid email or password"
+      }
+    }
+  ],
+  "metadata": {
+    "domain": "authentication",
+    "expected_outcome": "Error message is displayed"
+  }
+}

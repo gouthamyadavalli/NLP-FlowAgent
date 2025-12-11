@@ -1,0 +1,29 @@
+# FlowAgent Requirements
+# Core dependencies for the FlowAgent project
+
+# Web automation
+playwright>=1.40.0
+
+# LLM APIs (for baseline and agentic execution)
+openai>=1.0.0  # Optional - for GPT-4 baseline
+browser-use>=0.9.0  # Agentic browser automation
+langchain-google-genai>=3.0.0  # For Gemini models
+
+# Data processing
+pandas>=2.0.0
+datasets>=2.14.0
+
+# ML/Training (for fine-tuning phase)
+transformers>=4.35.0
+accelerate>=0.24.0
+torch>=2.1.0
+peft>=0.6.0  # For LoRA fine-tuning
+
+# Jupyter notebooks
+jupyter>=1.0.0
+ipython>=8.0.0
+notebook>=7.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0

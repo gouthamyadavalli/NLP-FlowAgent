@@ -1,0 +1,52 @@
+{
+  "id": "auth_signup_success",
+  "flow_description": "New user signs up and is redirected to dashboard",
+  "actions": [
+    {
+      "type": "navigate",
+      "value": "http://localhost:8000/signup.html"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "name-input"
+      },
+      "value": "John Doe"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "email-input"
+      },
+      "value": "newuser@example.com"
+    },
+    {
+      "type": "input",
+      "locator": {
+        "data-testid": "password-input"
+      },
+      "value": "newpassword123"
+    },
+    {
+      "type": "click",
+      "locator": {
+        "data-testid": "signup-button"
+      }
+    },
+    {
+      "type": "wait",
+      "value": "1500"
+    },
+    {
+      "type": "assert",
+      "locator": {
+        "data-testid": "dashboard",
+        "text": "Welcome"
+      }
+    }
+  ],
+  "metadata": {
+    "domain": "authentication",
+    "expected_outcome": "User is registered and sees dashboard"
+  }
+}
